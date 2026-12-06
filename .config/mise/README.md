@@ -57,6 +57,8 @@ The component task installs these files below mise's persistent Android SDK inst
 
 ## Managing Python CLI tools
 
+Python uses the precompiled builds recorded in the lockfiles, with `settings.python.compile = false` set explicitly in `config.toml`. This also overrides Mise's source-build default on NixOS. NixOS hosts need `nix-ld` enabled; the QixOS `mise-compat` module supplies it.
+
 Mise manages persistent Python command-line tools with the `pipx:` backend. When `uv` is available, mise uses `uv tool install` for those tools.
 
 Use `pipxu` and the `pipxu-shell` helper for ad hoc Python tools that should not be pinned in this repository.

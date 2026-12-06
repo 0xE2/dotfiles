@@ -8,6 +8,10 @@ system_deps = "warn"
 [settings.go]
 set_gobin = false
 
+[settings.python]
+# Match the precompiled artifacts in the locks; NixOS provides nix-ld for them.
+compile = false
+
 [bootstrap.repos]
 "~/.local/share/zsh-plugins/powerlevel10k" = { url = "https://github.com/romkatv/powerlevel10k.git", ref = "9253fb1c5034410c43a0c681ff8294181c54016c" }
 "~/.local/share/zsh-plugins/zsh-autosuggestions" = { url = "https://github.com/zsh-users/zsh-autosuggestions.git", ref = "85919cd1ffa7d2d5412f6d3fe437ebdbeeec4fc5" }
