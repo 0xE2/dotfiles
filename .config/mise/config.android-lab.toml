@@ -1,7 +1,7 @@
 [tools]
 "pipx:mitmproxy" = { version = "latest", depends = ["python", "uv"] }
 "github:Genymobile/scrcpy" = "4.1"
-pipx:frida-tools@latest
+"pipx:frida-tools" = { version = "latest", depends = ["python", "uv"] }
 
 [tools."github:skylot/jadx"]
 version = "latest"
