@@ -46,7 +46,7 @@ It refuses a destination that is a real file or points somewhere else. Resolve t
 
 ## Plugin ownership
 
-Mise bootstrap clones Zsh plugins, TPM, and tmux plugins at exact commits. Shell startup only loads existing checkouts and never accesses the network. TPM is a loader, not the update mechanism; do not use its install/update shortcuts to change plugin revisions.
+The shared Mise `config.toml` declares Zsh plugins, TPM, and tmux plugins at exact commits, independently of the selected tool environments. Mise bootstrap installs these repositories for every profile, including profiles that use Nix-provided shell tools. Shell startup only loads existing checkouts and never accesses the network. TPM is a loader, not the update mechanism; do not use its install/update shortcuts to change plugin revisions.
 
 ## Shell completion and integrations
 
@@ -78,7 +78,6 @@ The check covers Bash syntax, ShellCheck, shfmt, mise formatting, every profile,
 
 ## Situational helpers
 
-- `mitmproxy-env` prepares proxy and CA environment variables for the current
-  Zsh session.
+- `mitmproxy-env` prepares proxy and CA environment variables for the current Zsh session.
 - `kpx` integrates KeePassXC where its CLI is available.
 - `scripts/Add-Route-to-Tailnet-via-WSL.ps1` is a standalone Windows utility.

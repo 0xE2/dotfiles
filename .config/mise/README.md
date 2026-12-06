@@ -9,6 +9,7 @@ Run repository scripts from the repository root.
 The mise configuration is split across these files:
 
 - `config.*.toml` files define tools and tasks for each environment.
+- `config.toml` defines shared settings and pinned shell plugin repositories for every environment selection.
 - `mise.*.lock` files pin resolved tool versions, downloads, and checksums.
 - `profiles/*.miserc.toml` files define committed environment selections.
 - `miserc.toml` selects the active profile or generated environment list.
@@ -129,8 +130,7 @@ Add a new tool as follows:
    mise install mytool
    ```
 
-If the tool should be available in all profiles, add it to `config.shell-base.toml`.
-If it's profile-specific, add it to the relevant config and make sure the target profile's `miserc.toml` includes that env.
+If the tool should be available in all profiles, add it to `config.shell-base.toml`. If it's profile-specific, add it to the relevant config and make sure the target profile's `miserc.toml` includes that env.
 
 ## Reinstalling pipx tools after option changes
 
