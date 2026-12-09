@@ -179,6 +179,9 @@ fi
 # Other
 ####################################################################################################
 
+# Required for GPG passphrase prompts in terminal
+export GPG_TTY=$(tty)
+
 autoload -Uz get_tunnel_ipv4
 autoload -Uz mitmproxy-env
 autoload -Uz pipxu-shell
