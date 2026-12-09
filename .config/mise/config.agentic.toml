@@ -1,4 +1,7 @@
 [tools]
 "npm:@openai/codex" = "latest"
+# NOTE: mise skips npm postinstall scripts, so the native binary won't be installed automatically.
+# After `mise install` or `mise upgrade`, run manually:
+#   node ~/.local/share/mise/installs/npm-anthropic-ai-claude-code/latest/node_modules/@anthropic-ai/claude-code/install.cjs
 "npm:@anthropic-ai/claude-code" = "latest"
 "npm:@fission-ai/openspec" = "latest"
